@@ -1,0 +1,19 @@
+.goal-milestones{display:grid;gap:5px;margin:12px 0;padding:9px;border:1px solid #29292f;border-radius:7px;background:#141417}.goal-milestone-progress{display:flex;justify-content:space-between;margin-bottom:3px;color:#a8a5af;font-size:8px}.goal-milestone-progress span{color:#c3aaff}.goal-milestone{display:flex;align-items:center;gap:7px;padding:5px 2px;border:0;background:transparent;color:#b7b4bd;text-align:left;font-size:8px}.goal-milestone>span{display:grid;place-items:center;color:#777580}.goal-milestone.complete{color:#91c6a1}.goal-milestone.complete>span{color:#91c6a1}.milestone-add{display:flex;gap:5px;margin-top:9px}.milestone-add input{flex:1;min-width:0;padding:7px 8px;border:1px solid #34343c;border-radius:6px;background:#131316;color:#eeedf2;font:400 9px 'DM Sans'}.milestone-add .icon-action{width:30px;height:29px}.goal-actions{margin-top:9px}
+.goal-reward-preview {
+  display: grid;
+  gap: 4px;
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--line, #e5e7eb);
+  border-radius: 12px;
+  background: var(--surface-muted, #f8fafc);
+}
+
+.goal-reward-preview span {
+  color: var(--accent, #7c3aed);
+  font-weight: 700;
+}
+
+.goal-reward-preview small {
+  color: var(--muted, #64748b);
+}
